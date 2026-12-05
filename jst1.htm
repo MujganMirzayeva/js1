@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="az">
+    <head>
+    <meta charset="UTF-8">
+    <title>JS</title>
+    <style>
+        body {
+        margin: 0;
+        margin-top: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        }
+
+        .row {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        }
+
+    </style>
+    </head>
+    <body>
+
+    <div class="row">
+        <input type="text" id="input1" value="Vahid" />
+        <button onclick="change()"> <=> </button>
+        <input type="text" id="input2" value="Kenan" />
+    </div>
+
+    <div class="row">
+        <input type="number" id="a" value="1" />
+        <input type="number" id="b" value="7" />
+        <input type="number" id="c" value="17" />
+        <button onclick="calc()">Ok</button>
+    </div>
+
+    <div id="result">
+        <div id="cem">Cem: </div>
+        <div id="ort">Ort: </div>
+        <div id="hasil">Hasil: </div>
+    </div>
+
+    <script>
+        function change() {
+        let a = document.getElementById("input1");
+        let b = document.getElementById("input2");
+        let temp = a.value;
+        a.value = b.value;
+        b.value = temp;
+        }
+
+        function calc() {
+        let n1 = Number(document.getElementById("a").value);
+        let n2 = Number(document.getElementById("b").value);
+        let n3 = Number(document.getElementById("c").value);
+
+        let cem = n1 + n2 + n3;
+        let ort = cem / 3;
+        let hasil = n1 * n2 * n3;
+
+        document.getElementById("cem").textContent = "Cem: " + cem;
+        document.getElementById("ort").textContent = "Ort: " + ort;
+        document.getElementById("hasil").textContent = "Hasil: " + hasil;
+        }
+
+        calc();
+    </script>
+
+    </body>
+</html>

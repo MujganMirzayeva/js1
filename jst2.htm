@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="az">
+    <head>
+    <meta charset="UTF-8" />
+    <title>JS</title>
+    <style>
+        body {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        margin-top: 40px;
+        }
+
+        .card {
+        width: 260px;
+        padding: 15px;
+        border: 1px solid #000;
+        background-color: #ffaed7;
+        }
+
+        form {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        }
+    </style>
+    </head>
+    <body>
+
+    <div class="card">
+        <h3 id="outAdSoyad">Ad Soyad</h3>
+        <p id="outYas">Yaş</p>
+        <p id="outUni">Universitet</p>
+        <p id="outElaqe">Əlaqə</p>
+    </div>
+
+    <form onsubmit="return false;">
+        <input type="text" id="inAdSoyad" placeholder="Ad Soyad" />
+        <input type="number" id="inYas" placeholder="Yaş" />
+        <input type="text" id="inUni" placeholder="Universitet" />
+        <input type="text" id="inElaqe" placeholder="Əlaqə" />
+        <button type="button" onclick="yarat()">ฅ՞•ﻌ•՞ฅ</button>
+    </form>
+
+    <script>
+        function yarat() {
+        const adSoyad = document.getElementById("inAdSoyad").value;
+        const yas = document.getElementById("inYas").value;
+        const uni = document.getElementById("inUni").value;
+        const elaqe = document.getElementById("inElaqe").value;
+
+        document.getElementById("outAdSoyad").textContent = adSoyad || "Ad Soyad";
+        document.getElementById("outYas").textContent = yas ? "Yaş: " + yas : "Yaş";
+        document.getElementById("outUni").textContent = uni || "Universitet";
+        document.getElementById("outElaqe").textContent = elaqe || "Əlaqə";
+        }
+    </script>
+
+    </body>
+</html>
